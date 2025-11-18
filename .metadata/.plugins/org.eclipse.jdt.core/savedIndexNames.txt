@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+D:\Application workspace\SpringTool Suits\workspace-spring-tools-for-eclipse-4.32.0.RELEASE-saga-choreography-ex-2\.metadata\.plugins\org.eclipse.jdt.core
+21305857.index
+4066810286.index
+1118982603.index
+1865797976.index
+3095571374.index
